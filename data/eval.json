@@ -1,0 +1,14 @@
+[
+  {
+    "query": "What does the liquidity coverage ratio measure?",
+    "relevant_docs": ["liquidity_policy.txt"]
+  },
+  {
+    "query": "How is expected loss calculated in credit risk?",
+    "relevant_docs": ["credit_risk_overview.txt"]
+  },
+  {
+    "query": "Which metrics are used for market risk monitoring?",
+    "relevant_docs": ["market_risk_note.txt"]
+  }
+]

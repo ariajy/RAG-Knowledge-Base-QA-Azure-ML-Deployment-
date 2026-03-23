@@ -1,0 +1,23 @@
+app:
+  data_dir: "data"
+  docs_dir: "data/docs"
+  index_dir: "data/index"
+  eval_file: "data/eval.json"
+
+chunking:
+  max_words: 220
+  overlap_words: 40
+
+embeddings:
+  provider: "local_fallback"  # options: local_fallback, sentence_transformers, openai
+  model_name: "all-MiniLM-L6-v2"  # used for sentence_transformers
+  openai_model: "text-embedding-3-small"
+
+retrieval:
+  top_k: 5
+  score_threshold: 0.2
+
+generation:
+  provider: "extractive"  # options: extractive, openai
+  openai_model: "gpt-4o-mini"
+  max_context_chunks: 4

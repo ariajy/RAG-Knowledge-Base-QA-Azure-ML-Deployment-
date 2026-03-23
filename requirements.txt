@@ -1,0 +1,8 @@
+numpy>=1.24.0
+pyyaml>=6.0
+
+# Optional (uncomment if you want local embeddings)
+# sentence-transformers>=2.5.0
+
+# Optional (uncomment if you want OpenAI generation or embeddings)
+# openai>=1.0.0

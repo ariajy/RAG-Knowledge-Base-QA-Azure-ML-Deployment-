@@ -1,0 +1,5 @@
+Credit Risk Overview (Excerpt)
+Credit risk is the risk of loss arising from a counterparty's failure to meet its contractual obligations.
+The bank evaluates credit risk using probability of default (PD), loss given default (LGD), and exposure at default (EAD).
+Expected loss (EL) is calculated as PD * LGD * EAD and is used for pricing and portfolio management.
+Underwriting includes borrower financial analysis, collateral assessment, and covenant structure.

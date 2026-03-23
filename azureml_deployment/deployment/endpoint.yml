@@ -1,0 +1,4 @@
+$schema: https://azuremlschemas.azureedge.net/latest/managedOnlineEndpoint.schema.json
+name: rf-classifier-endpoint
+auth_mode: key
+description: Random Forest classifier real-time endpoint

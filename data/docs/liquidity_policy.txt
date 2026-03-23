@@ -1,0 +1,6 @@
+Liquidity Policy (Excerpt)
+Our liquidity framework is designed to ensure the bank can meet obligations during stressed market conditions.
+Key metric: Liquidity Coverage Ratio (LCR). LCR is defined as high-quality liquid assets divided by net cash outflows over a 30-day stress scenario.
+Minimum internal target: 110% to provide a buffer above regulatory minimums.
+Monitoring cadence: daily dashboard with escalation if LCR falls below 115% for two consecutive business days.
+Funding sources: diversified wholesale funding, retail deposits, secured borrowing facilities, and central bank access.

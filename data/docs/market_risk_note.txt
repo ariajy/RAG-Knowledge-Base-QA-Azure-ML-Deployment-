@@ -1,0 +1,5 @@
+Market Risk Note (Excerpt)
+Market risk is the potential loss from adverse movements in market prices such as interest rates, FX rates, and equity prices.
+The bank uses Value at Risk (VaR) and stress testing for daily risk monitoring.
+Limit framework: portfolio VaR and sensitivity limits by asset class and region, with daily exception reporting.
+Hedging activities are approved by the Asset-Liability Committee (ALCO).
